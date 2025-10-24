@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --main-color:#121826;
+    --second-color:#212936;
+    --heading-color:#E5E7EB;
+    --pargrah-color:#D2D5DA;
+}
+
+body {
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    background-image: url(images/Background_image@2x.png);
+    background-size: cover;
+    background-color: var(--main-color);
+}
+
+h1,h2 {
+    font-weight: 600;
+    font-style: normal;
+    color: var(--heading-color);
+}
+p {
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.container {
+    padding: 40px 100px;
+
+}
+.container .heading {
+    width: 450px;
+    margin: 0px auto 50px;
+    text-align: center;
+}
+
+.heading h1 {
+    font-size: 40px;
+}
+.heading p {
+    color: #9DA3AE;
+    margin-top: 10px;
+}
+
+.features {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+.features .feature {
+    background-color: var(--second-color);
+    width: 300px;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.features .feature div {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+.features .feature div.feedback {
+    background-color: #FCEED8;
+}
+.features .feature div.targeted {
+    background-color: #DEE9FC;
+}
+.features .feature div.respond {
+    background-color: #FBE5E6;
+}
+.features .feature h2 {
+    font-size: 20px;
+}
+.features .feature p {
+    color:#9DA3AE;;
+}
+.features .feature img {
+    border-radius: 15px;
+}
+
+/* from 0px to 1025px  overwrite on max-width:640px */
+@media (max-width:1200px) {
+    .features {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width:640px) {
+    .container {
+        padding: 20px;
+    }
+    .container .heading {
+        width: 330px;
+    }
+    .features {
+        margin: auto;
+        width: fit-content;
+    }
+
+}
+
